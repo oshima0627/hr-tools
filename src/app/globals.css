@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f8fafc;
+  --surface: #ffffff;
+  --ink-primary: #0f172a;
+  --ink-secondary: #475569;
+  --brand: #0f766e;
+  --brand-hover: #115e59;
+  --accent-warm: #d97706;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
+    "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,1302 @@
+{
+  "updatedAt": "2026-12-23",
+  "taxRate": 0.1,
+  "categories": [
+    {
+      "id": "ats",
+      "slug": "ats",
+      "name": "採用管理（ATS）",
+      "shortName": "採用管理",
+      "title": "採用管理システム（ATS）の公式料金比較｜候補者数で月額試算",
+      "description": "ジョブカン採用管理、HERP Hire、採用一括かんりくん、HRMOS採用、Talentioの公式料金を比較。無料枠・候補者数段階制・要見積もりを正確に表示します。",
+      "unitLabel": "月間新規候補者数",
+      "keyPoints": [
+        "候補者数（応募者数）に応じた段階制や年間応募数上限が料金の分かれ目になります。",
+        "中堅〜大規模向けATSは要見積もりが多いため、公開価格と要見積もり枠を明確に分離しています。",
+        "一次情報が確認できないサービスは推測価格を入れず除外しています。"
+      ]
+    },
+    {
+      "id": "labor",
+      "slug": "labor",
+      "name": "労務管理",
+      "shortName": "労務管理",
+      "title": "労務管理ツールの公式料金比較｜従業員数で月額・年額を即試算",
+      "description": "freee人事労務、マネーフォワード クラウド社会保険、ジョブカン労務HR、オフィスステーション 労務、SmartHR、ジンジャーの公式料金を従業員数で比較試算できます。",
+      "unitLabel": "従業員数",
+      "keyPoints": [
+        "基本料金＋超過ID課金型と、1名あたり単価（最低利用料金あり）型が混在するため人数帯で最安が変わります。",
+        "初期登録料（オフィスステーション 110,000円税込など）の有無も初年度コストに大きく影響します。",
+        "マネーフォワードは共通基本料金が複数サービス併用でも1回計上される点が特徴です。"
+      ]
+    },
+    {
+      "id": "evaluation",
+      "slug": "evaluation",
+      "name": "人事評価・タレントマネジメント",
+      "shortName": "人事評価",
+      "title": "人事評価・タレントマネジメントの公式料金比較｜公開価格と要見積もりを整理",
+      "description": "マネーフォワード クラウド人事管理、HRBrain、カオナビ、タレントパレット、あしたのクラウド、HRMOSタレントマネジメント、SmartHR 人事評価の料金体系を比較します。",
+      "unitLabel": "従業員数",
+      "keyPoints": [
+        "この領域は従業員数・利用モジュールごとの個別見積もりが主流です。",
+        "料金非公開サービスに推測の月額を入れず、公式に確認できた範囲のみを表示しています。",
+        "公開価格で試算できるマネーフォワード クラウド人事管理と要見積もり各社の比較に活用できます。"
+      ]
+    },
+    {
+      "id": "payroll",
+      "slug": "payroll",
+      "name": "給与計算",
+      "shortName": "給与計算",
+      "title": "給与計算ソフトの公式料金比較｜従業員数で月額・年額を即試算",
+      "description": "freee人事労務、マネーフォワード クラウド給与、ジョブカン給与計算、弥生給与 Next、オフィスステーション 給与明細の公式料金を従業員数で比較試算できます。",
+      "unitLabel": "従業員数",
+      "keyPoints": [
+        "給与計算そのものとWeb明細配信・勤怠・労務オプションの課金単位の違いに注意が必要です。",
+        "弥生給与 Nextは給与計算・明細作成自体は基本料金内で、Web明細配信等の超過分のみ従量課金されます。",
+        "オフィスステーション 給与明細は人数帯ごとの段階単価＋初期登録料110,000円（税込）です。"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "slug": "jobcan-ats",
+      "name": "ジョブカン採用管理",
+      "vendor": "株式会社DONUTS",
+      "categories": [
+        "ats"
+      ],
+      "primaryCategory": "ats",
+      "summary": "月間新規候補者数に応じた明確な料金体系を採用するクラウド型ATS。30名までの無料プランと30日間の無料お試しあり。",
+      "pricingUrl": "https://ats.jobcan.ne.jp/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": true,
+      "freePlanSummary": "月間新規候補者30名まで無料（一部機能制限あり）",
+      "officialHighlights": [
+        "無料プランあり（月間新規候補者30名まで）",
+        "30日間の無料お試し期間あり",
+        "月8,500円（税抜）からの明瞭な候補者数段階制"
+      ],
+      "officialNotes": [
+        "公式表示価格は税抜です。画面上では消費税10%を加えた税込換算額を主表示しています。",
+        "候補者数1,001名以上のプランは公式にて要問い合わせとなります。"
+      ],
+      "targetScale": "小規模〜中堅企業（月間新規候補者 〜1,000名）",
+      "defaultPlanId": "jobcan-ats-lite",
+      "plans": [
+        {
+          "id": "jobcan-ats-free",
+          "name": "無料プラン",
+          "model": "free",
+          "maxCount": 30,
+          "countUnit": "candidates_month",
+          "tax": "excluded",
+          "pricingUrl": "https://all.jobcan.ne.jp/plan/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "月間新規候補者数30名まで利用可能（一部機能制限あり）"
+          ]
+        },
+        {
+          "id": "jobcan-ats-lite",
+          "name": "LITEプラン",
+          "model": "flat",
+          "monthly": 8500,
+          "maxCount": 50,
+          "countUnit": "candidates_month",
+          "tax": "excluded",
+          "pricingUrl": "https://ats.jobcan.ne.jp/",
+          "checkedAt": "2026-12-23",
+          "recommended": true,
+          "notes": [
+            "月間新規候補者数50名まで月額8,500円（税抜）"
+          ]
+        },
+        {
+          "id": "jobcan-ats-standard",
+          "name": "STANDARDプラン",
+          "model": "tiered_flat",
+          "countUnit": "candidates_month",
+          "tax": "excluded",
+          "pricingUrl": "https://all.jobcan.ne.jp/plan/",
+          "checkedAt": "2026-12-23",
+          "tiers": [
+            {
+              "min": 1,
+              "max": 150,
+              "flatMonthly": 30000,
+              "label": "〜150名（51〜150名帯）"
+            },
+            {
+              "min": 151,
+              "max": 300,
+              "flatMonthly": 70000,
+              "label": "151〜300名帯"
+            },
+            {
+              "min": 301,
+              "max": 1000,
+              "flatMonthly": 120000,
+              "label": "301〜1,000名帯"
+            },
+            {
+              "min": 1001,
+              "max": null,
+              "quote": true,
+              "label": "1,001名以上（要問い合わせ）"
+            }
+          ],
+          "notes": [
+            "月間新規候補者数に応じた段階定額制（税抜）"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "herp-hire",
+      "name": "HERP Hire",
+      "vendor": "株式会社HERP",
+      "categories": [
+        "ats"
+      ],
+      "primaryCategory": "ats",
+      "summary": "スクラム採用を推進するAI時代の採用管理システム。年間応募数300名以下なら無料で使えるFreeプランを提供。",
+      "pricingUrl": "https://lp.herp.cloud/price",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": true,
+      "freePlanSummary": "年間応募数300名以下はFreeプラン（0円）",
+      "officialHighlights": [
+        "Freeプランあり（年間応募数300名以下で0円）",
+        "公式ページから料金表の無料ダウンロード可能"
+      ],
+      "officialNotes": [
+        "有料プランは月額50,000円〜が目安ですが、詳細な料金体系・税区分は公式の料金表ダウンロードまたはお問い合わせで確認が必要です。"
+      ],
+      "targetScale": "スタートアップ〜成長企業",
+      "defaultPlanId": "herp-hire-paid",
+      "plans": [
+        {
+          "id": "herp-hire-free",
+          "name": "Freeプラン",
+          "model": "free",
+          "maxCount": 300,
+          "countUnit": "candidates_year",
+          "tax": "not_stated",
+          "pricingUrl": "https://lp.herp.cloud/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "年間応募数300名以下の企業向け無料プラン"
+          ]
+        },
+        {
+          "id": "herp-hire-paid",
+          "name": "有料プラン",
+          "model": "quote",
+          "fromMonthly": 50000,
+          "fromUnit": "company",
+          "fromTax": "not_stated",
+          "tax": "not_stated",
+          "pricingUrl": "https://lp.herp.cloud/price",
+          "checkedAt": "2026-12-23",
+          "quoteReason": "月額50,000円〜（詳細・税区分は公式料金表またはお問い合わせで確認）",
+          "notes": [
+            "採用規模や連携オプションに応じて個別案内"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kanrikun",
+      "name": "採用一括かんりくん",
+      "vendor": "HRクラウド株式会社",
+      "categories": [
+        "ats"
+      ],
+      "primaryCategory": "ats",
+      "summary": "新卒・中途採用の歩留まり改善と自動化に特化したAI搭載ATS。月額2万円〜のプラン体系でサポート無料。",
+      "pricingUrl": "https://www.career-cloud.asia/lp/plan",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "officialHighlights": [
+        "電話・フォームサポート無料",
+        "無料デモ提供あり"
+      ],
+      "officialNotes": [
+        "公式プランページには「月額費用 2万円〜」と記載がありますが、税区分およびプラン別詳細金額は未記載のため要見積もり枠として表示しています。"
+      ],
+      "targetScale": "新卒・中途採用を行う中小〜中堅企業",
+      "defaultPlanId": "kanrikun-quote",
+      "plans": [
+        {
+          "id": "kanrikun-quote",
+          "name": "料金プラン（要問い合わせ）",
+          "model": "quote",
+          "fromMonthly": 20000,
+          "fromUnit": "company",
+          "fromTax": "not_stated",
+          "tax": "not_stated",
+          "pricingUrl": "https://www.career-cloud.asia/lp/plan",
+          "checkedAt": "2026-12-23",
+          "quoteReason": "月額20,000円〜（公式ページに税区分・プラン別詳細未記載のため要見積もり）",
+          "notes": [
+            "無料デモ・個別見積もり対応"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hrmos-ats",
+      "name": "HRMOS採用",
+      "vendor": "株式会社ビズリーチ",
+      "categories": [
+        "ats"
+      ],
+      "primaryCategory": "ats",
+      "summary": "ビズリーチが提供するデータ活用型ATS。初期導入費0円・12カ月契約で、Lite / Standard / Enterpriseの3プラン構成。",
+      "pricingUrl": "https://hrmos.co/ats/price/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "officialHighlights": [
+        "初期導入費 0円",
+        "採用数に応じたLite / Standard / Enterprise構成"
+      ],
+      "officialNotes": [
+        "年間利用料金は公式サイトにて料金表ダウンロード・要見積もりです（契約期間12カ月）。"
+      ],
+      "targetScale": "中堅〜大企業・本格採用フェーズの成長企業",
+      "defaultPlanId": "hrmos-ats-quote",
+      "plans": [
+        {
+          "id": "hrmos-ats-quote",
+          "name": "Lite / Standard / Enterprise",
+          "model": "quote",
+          "tax": "not_stated",
+          "pricingUrl": "https://hrmos.co/ats/price/",
+          "checkedAt": "2026-12-23",
+          "quoteReason": "初期費用0円・年間契約（12カ月）。年間利用料金は料金表ダウンロードまたは要見積もり",
+          "notes": [
+            "Liteは累計登録応募者上限5,000人〜"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "talentio",
+      "name": "Talentio",
+      "vendor": "株式会社タレンティオ",
+      "categories": [
+        "ats"
+      ],
+      "primaryCategory": "ats",
+      "summary": "戦略人事・中途採用の高度な選考管理に対応する採用管理システム。料金は規模に応じた個別見積もり。",
+      "pricingUrl": "https://www.talentio.co.jp/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "officialHighlights": [
+        "採用規模・選考フローに合わせた柔軟なカスタマイズ"
+      ],
+      "officialNotes": [
+        "公式サイト上に金額の公開がないため、要見積もりとして表示しています。"
+      ],
+      "targetScale": "成長企業〜エンタープライズ",
+      "defaultPlanId": "talentio-quote",
+      "plans": [
+        {
+          "id": "talentio-quote",
+          "name": "料金プラン（要問い合わせ）",
+          "model": "quote",
+          "tax": "not_stated",
+          "pricingUrl": "https://www.talentio.co.jp/",
+          "checkedAt": "2026-12-23",
+          "quoteReason": "公式サイトにて料金非公開のため要見積もり",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "slug": "freee-hr",
+      "name": "freee人事労務",
+      "vendor": "フリー株式会社",
+      "categories": [
+        "labor",
+        "payroll"
+      ],
+      "primaryCategory": "labor",
+      "summary": "勤怠管理・給与計算・年末調整・入退社手続きを一元化できるクラウド人事労務ソフト。5段階の定型プランを提供。",
+      "pricingUrl": "https://www.freee.co.jp/hr/pricing/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "officialHighlights": [
+        "給与計算・勤怠・入退社・年末調整を1つで完結",
+        "freee会計とのシームレスな仕訳連携",
+        "ミニマム月額2,000円（税抜・年払い）から導入可能"
+      ],
+      "officialNotes": [
+        "公式比較表の金額は年払い・税抜表記です。月払い単価は公式比較表に未記載のため年払い基準で試算しています。",
+        "ミニマム〜アドバンスは5ID相当が最低月額、アウトソースは50ID相当（95,000円/月）が最低月額です。"
+      ],
+      "targetScale": "小規模事業者〜中堅企業",
+      "defaultPlanId": "freee-hr-standard",
+      "plans": [
+        {
+          "id": "freee-hr-minimum",
+          "name": "ミニマム（年払い）",
+          "model": "per_user_with_minimum",
+          "unitPriceMonthly": 400,
+          "minMonthly": 2000,
+          "onlyAnnual": true,
+          "tax": "excluded",
+          "pricingUrl": "https://www.freee.co.jp/hr/pricing/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "1IDあたり400円/月・最低月額2,000円（税抜・年払い）"
+          ]
+        },
+        {
+          "id": "freee-hr-starter",
+          "name": "スターター（年払い）",
+          "model": "per_user_with_minimum",
+          "unitPriceMonthly": 600,
+          "minMonthly": 3000,
+          "onlyAnnual": true,
+          "tax": "excluded",
+          "pricingUrl": "https://www.freee.co.jp/hr/pricing/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "1IDあたり600円/月・最低月額3,000円（税抜・年払い）"
+          ]
+        },
+        {
+          "id": "freee-hr-standard",
+          "name": "スタンダード（年払い・おすすめ）",
+          "model": "per_user_with_minimum",
+          "unitPriceMonthly": 800,
+          "minMonthly": 4000,
+          "onlyAnnual": true,
+          "tax": "excluded",
+          "pricingUrl": "https://www.freee.co.jp/hr/pricing/",
+          "checkedAt": "2026-12-23",
+          "recommended": true,
+          "notes": [
+            "1IDあたり800円/月・最低月額4,000円（税抜・年払い）"
+          ]
+        },
+        {
+          "id": "freee-hr-advance",
+          "name": "アドバンス（年払い）",
+          "model": "per_user_with_minimum",
+          "unitPriceMonthly": 1100,
+          "minMonthly": 5500,
+          "onlyAnnual": true,
+          "tax": "excluded",
+          "pricingUrl": "https://www.freee.co.jp/hr/pricing/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "1IDあたり1,100円/月・最低月額5,500円（税抜・年払い）"
+          ]
+        },
+        {
+          "id": "freee-hr-outsource",
+          "name": "アウトソース（年払い）",
+          "model": "per_user_with_minimum",
+          "unitPriceMonthly": 1900,
+          "minMonthly": 95000,
+          "onlyAnnual": true,
+          "tax": "excluded",
+          "pricingUrl": "https://www.freee.co.jp/hr/pricing/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "1IDあたり1,900円/月・最低月額95,000円（税抜・年払い・労務業務外部委託込み）"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mf-cloud-social-insurance",
+      "name": "マネーフォワード クラウド社会保険",
+      "vendor": "株式会社マネーフォワード",
+      "categories": [
+        "labor"
+      ],
+      "primaryCategory": "labor",
+      "summary": "社会保険・雇用保険の電子申請を効率化するクラウドソフト。共通基本料金内で12サービスが利用可能。",
+      "pricingUrl": "https://biz.moneyforward.com/social-insurance/price/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "officialHighlights": [
+        "初期費用0円・1ヶ月無料トライアルあり",
+        "年払いで月払いより年間18,000円（税抜）お得",
+        "共通基本料金は会計・給与等と併用しても1回のみの計上"
+      ],
+      "officialNotes": [
+        "マネーフォワード クラウドの共通基本料金は、複数サービス（会計・給与・社会保険・人事管理など）を併用しても1回のみ計上されます。",
+        "2027年6月に料金体系の一部改定が予定されています（公式サポートサイトで最新情報をご確認ください）。",
+        "表示価格はすべて税抜です。画面上では10%税込換算を主表示しています。"
+      ],
+      "targetScale": "ひとり法人〜従業員50名規模の中小企業（51名以上はERP要見積もり）",
+      "defaultPlanId": "mf-si-business",
+      "plans": [
+        {
+          "id": "mf-si-solo",
+          "name": "ひとり法人プラン",
+          "model": "base_plus_extra_users",
+          "baseAnnualMonthly": 2480,
+          "baseAnnualTotal": 29760,
+          "baseMonthly": 3980,
+          "includedUsers": 1,
+          "extraUserPrice": 0,
+          "maxUsers": 1,
+          "tax": "excluded",
+          "pricingUrl": "https://biz.moneyforward.com/social-insurance/price/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "士業アカウントを除きユーザー1名の場合のみ契約可能"
+          ]
+        },
+        {
+          "id": "mf-si-small",
+          "name": "スモールビジネスプラン",
+          "model": "base_plus_extra_users",
+          "baseAnnualMonthly": 4480,
+          "baseAnnualTotal": 53760,
+          "baseMonthly": 5980,
+          "includedUsers": 3,
+          "extraUserPrice": 0,
+          "maxUsers": 3,
+          "tax": "excluded",
+          "pricingUrl": "https://biz.moneyforward.com/social-insurance/price/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "従業員3名まで基本料金内"
+          ]
+        },
+        {
+          "id": "mf-si-business",
+          "name": "ビジネスプラン",
+          "model": "base_plus_extra_users",
+          "baseAnnualMonthly": 6480,
+          "baseAnnualTotal": 77760,
+          "baseMonthly": 7980,
+          "includedUsers": 5,
+          "extraUserPrice": 100,
+          "maxUsers": 50,
+          "extraLabel": "6名以上 100円/名",
+          "tax": "excluded",
+          "pricingUrl": "https://biz.moneyforward.com/social-insurance/price/",
+          "checkedAt": "2026-12-23",
+          "recommended": true,
+          "notes": [
+            "5名まで基本料金内・6名以上は100円/名/月（税抜）"
+          ]
+        },
+        {
+          "id": "mf-si-erp",
+          "name": "中堅〜大企業向け（ERP）",
+          "model": "quote",
+          "minUsersHint": 51,
+          "tax": "excluded",
+          "pricingUrl": "https://biz.moneyforward.com/social-insurance/price/",
+          "checkedAt": "2026-12-23",
+          "quoteReason": "従業員51名以上目安はマネーフォワード クラウドERPとして個別見積もり",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "slug": "jobcan-labor",
+      "name": "ジョブカン労務HR",
+      "vendor": "株式会社DONUTS",
+      "categories": [
+        "labor"
+      ],
+      "primaryCategory": "labor",
+      "summary": "従業員情報管理・労務手続き・年末調整・ストレスチェックまで対応。5名までの無料プランと1名400円の明快な単価。",
+      "pricingUrl": "https://all.jobcan.ne.jp/plan/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": true,
+      "freePlanSummary": "従業員5名まで無料プランあり",
+      "officialHighlights": [
+        "無料プランあり（従業員5名まで）",
+        "1名400円/月（税抜）・最低利用料金2,000円/月（税抜）"
+      ],
+      "officialNotes": [
+        "公式料金は税抜表示です。画面では10%税込換算を主表示しています。"
+      ],
+      "targetScale": "小規模〜中堅企業",
+      "defaultPlanId": "jobcan-labor-paid",
+      "plans": [
+        {
+          "id": "jobcan-labor-free",
+          "name": "無料プラン",
+          "model": "free",
+          "maxCount": 5,
+          "countUnit": "employees",
+          "tax": "excluded",
+          "pricingUrl": "https://all.jobcan.ne.jp/plan/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "従業員5名まで利用可能（一部機能制限あり）"
+          ]
+        },
+        {
+          "id": "jobcan-labor-paid",
+          "name": "有料プラン",
+          "model": "per_user_with_minimum",
+          "unitPriceMonthly": 400,
+          "minMonthly": 2000,
+          "tax": "excluded",
+          "pricingUrl": "https://all.jobcan.ne.jp/plan/",
+          "checkedAt": "2026-12-23",
+          "recommended": true,
+          "notes": [
+            "400円/名/月（税抜）・最低利用料金2,000円/月（税抜）"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "officestation-roumu",
+      "name": "オフィスステーション 労務",
+      "vendor": "株式会社エフアンドエム",
+      "categories": [
+        "labor"
+      ],
+      "primaryCategory": "labor",
+      "summary": "アラカルト型で必要な機能だけ導入できる労務クラウド。公式表記が税込で分かりやすい単価設計。",
+      "pricingUrl": "https://www.officestation.jp/roumu/pricing/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "initialFee": {
+        "amount": 110000,
+        "tax": "included",
+        "note": "初回のみ登録料 110,000円（税込）が必要"
+      },
+      "officialHighlights": [
+        "公式表示が税込440円/名（10名以下は一律4,400円税込）",
+        "アラカルト型で給与明細・年末調整等と必要な分だけ組み合わせ可能"
+      ],
+      "officialNotes": [
+        "月額利用料とは別に、初回のみ登録料110,000円（税込）がかかります。",
+        "公式ページが税込表記のため、1.1倍せず公式税込金額をそのまま表示しています。"
+      ],
+      "targetScale": "中小企業〜大企業",
+      "defaultPlanId": "os-roumu-standard",
+      "plans": [
+        {
+          "id": "os-roumu-standard",
+          "name": "オフィスステーション 労務",
+          "model": "per_user_with_minimum",
+          "unitPriceMonthly": 440,
+          "minMonthly": 4400,
+          "tax": "included",
+          "pricingUrl": "https://www.officestation.jp/roumu/pricing/",
+          "checkedAt": "2026-12-23",
+          "recommended": true,
+          "notes": [
+            "440円/名/月（税込）・10名以下は一律4,400円/月（税込）",
+            "別途、初期登録料110,000円（税込）が必要"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "smarthr-labor",
+      "name": "SmartHR（労務管理）",
+      "vendor": "株式会社SmartHR",
+      "categories": [
+        "labor"
+      ],
+      "primaryCategory": "labor",
+      "summary": "労務管理クラウドの定番サービス。30名までの小規模事業者向け¥0プランと、15日間無料トライアルを提供。",
+      "pricingUrl": "https://smarthr.jp/pricing",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": true,
+      "freePlanSummary": "¥0プランあり（従業員30名まで・小規模事業者向け）",
+      "officialHighlights": [
+        "¥0プランあり（従業員30名まで登録可能）",
+        "初期導入費用・サポート費用無料（※個別導入支援を除く）",
+        "クレジットカード登録不要の15日間無料トライアル"
+      ],
+      "officialNotes": [
+        "有料プラン（人事・労務エッセンシャルプラン／HRストラテジープラン）は規模・機能に応じた個別見積もりです。"
+      ],
+      "targetScale": "小規模事業者（¥0プラン）〜大企業",
+      "defaultPlanId": "smarthr-labor-paid",
+      "plans": [
+        {
+          "id": "smarthr-labor-free",
+          "name": "¥0プラン",
+          "model": "free",
+          "maxCount": 30,
+          "countUnit": "employees",
+          "tax": "excluded",
+          "pricingUrl": "https://smarthr.jp/pricing",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "30名までの従業員情報を登録できる小規模事業者向け無料プラン"
+          ]
+        },
+        {
+          "id": "smarthr-labor-paid",
+          "name": "人事・労務エッセンシャル / HRストラテジー",
+          "model": "quote",
+          "tax": "excluded",
+          "pricingUrl": "https://smarthr.jp/pricing",
+          "checkedAt": "2026-12-23",
+          "quoteReason": "従業員数・利用機能に応じた個別見積もり（初期導入費・サポート費無料※一部支援除く）",
+          "notes": [
+            "15日間無料トライアルあり"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "jinjer",
+      "name": "ジンジャー（jinjer）",
+      "vendor": "jinjer株式会社",
+      "categories": [
+        "labor"
+      ],
+      "primaryCategory": "labor",
+      "summary": "人事労務・勤怠・給与・ワークフローを統合データベースで管理できるクラウド人事システム。",
+      "pricingUrl": "https://hcm-jinjer.com/price/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "officialHighlights": [
+        "月額300円〜/名（税別）の従量制体系",
+        "必要なプロダクトを組み合わせて拡張可能"
+      ],
+      "officialNotes": [
+        "公式ページでは「初期費用＋月額300円〜（税別）」と案内されており、製品別・人数別の確定単価は個別見積もりのため要見積もり枠として表示しています。"
+      ],
+      "targetScale": "中小〜中堅・大企業",
+      "defaultPlanId": "jinjer-quote",
+      "plans": [
+        {
+          "id": "jinjer-quote",
+          "name": "ジンジャー各製品プラン",
+          "model": "quote",
+          "fromMonthly": 300,
+          "fromUnit": "user",
+          "fromTax": "excluded",
+          "tax": "excluded",
+          "pricingUrl": "https://hcm-jinjer.com/price/",
+          "checkedAt": "2026-12-23",
+          "quoteReason": "初期費用別途・製品構成と人数により個別見積もり（公式下限目安: 300円〜/名 税別）",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "slug": "mf-cloud-employee",
+      "name": "マネーフォワード クラウド人事管理",
+      "vendor": "株式会社マネーフォワード",
+      "categories": [
+        "evaluation"
+      ],
+      "primaryCategory": "evaluation",
+      "summary": "従業員データベース・身上申請・雇用契約締結・組織マスタを一元管理。料金表が公開されており試算が可能。",
+      "pricingUrl": "https://biz.moneyforward.com/employee/price/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "officialHighlights": [
+        "初期費用0円・1ヶ月無料トライアルあり",
+        "人事管理領域では珍しく公開価格で月額試算が可能",
+        "ビジネスプランは10名まで基本料金内（11名以上600円/名）"
+      ],
+      "officialNotes": [
+        "マネーフォワード クラウドの共通基本料金は、複数サービスを併用しても1回のみ計上されます。",
+        "2027年6月に料金体系の一部改定が予定されています（公式サポートサイトで最新情報をご確認ください）。"
+      ],
+      "targetScale": "ひとり法人〜従業員50名規模（51名以上はERP要見積もり）",
+      "defaultPlanId": "mf-emp-business",
+      "plans": [
+        {
+          "id": "mf-emp-solo",
+          "name": "ひとり法人プラン",
+          "model": "base_plus_extra_users",
+          "baseAnnualMonthly": 2480,
+          "baseAnnualTotal": 29760,
+          "baseMonthly": 3980,
+          "includedUsers": 1,
+          "extraUserPrice": 0,
+          "maxUsers": 1,
+          "tax": "excluded",
+          "pricingUrl": "https://biz.moneyforward.com/employee/price/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "ユーザー1名限定"
+          ]
+        },
+        {
+          "id": "mf-emp-small",
+          "name": "スモールビジネスプラン",
+          "model": "base_plus_extra_users",
+          "baseAnnualMonthly": 4480,
+          "baseAnnualTotal": 53760,
+          "baseMonthly": 5980,
+          "includedUsers": 3,
+          "extraUserPrice": 0,
+          "maxUsers": 3,
+          "tax": "excluded",
+          "pricingUrl": "https://biz.moneyforward.com/employee/price/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "3名まで基本料金内"
+          ]
+        },
+        {
+          "id": "mf-emp-business",
+          "name": "ビジネスプラン",
+          "model": "base_plus_extra_users",
+          "baseAnnualMonthly": 6480,
+          "baseAnnualTotal": 77760,
+          "baseMonthly": 7980,
+          "includedUsers": 10,
+          "extraUserPrice": 600,
+          "maxUsers": 50,
+          "extraLabel": "11名以上 600円/名",
+          "tax": "excluded",
+          "pricingUrl": "https://biz.moneyforward.com/employee/price/",
+          "checkedAt": "2026-12-23",
+          "recommended": true,
+          "notes": [
+            "10名まで基本料金内・11名以上は600円/名/月（税抜）"
+          ]
+        },
+        {
+          "id": "mf-emp-erp",
+          "name": "中堅〜大企業向け（ERP）",
+          "model": "quote",
+          "minUsersHint": 51,
+          "tax": "excluded",
+          "pricingUrl": "https://biz.moneyforward.com/employee/price/",
+          "checkedAt": "2026-12-23",
+          "quoteReason": "従業員51名以上目安は個別見積もり",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "slug": "hrbrain",
+      "name": "HRBrain",
+      "vendor": "株式会社HRBrain",
+      "categories": [
+        "evaluation"
+      ],
+      "primaryCategory": "evaluation",
+      "summary": "人事評価・タレントマネジメント・組織診断サーベイ・労務まで拡張できる人的資本経営プラットフォーム。",
+      "pricingUrl": "https://www.hrbrain.jp/price",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "officialHighlights": [
+        "人事評価からタレントマネジメント・サーベイまで必要機能を選択可能"
+      ],
+      "officialNotes": [
+        "公式サイトにて料金非公開のため要見積もりとして表示しています。"
+      ],
+      "targetScale": "中小〜大企業",
+      "defaultPlanId": "hrbrain-quote",
+      "plans": [
+        {
+          "id": "hrbrain-quote",
+          "name": "料金プラン（要問い合わせ）",
+          "model": "quote",
+          "tax": "not_stated",
+          "pricingUrl": "https://www.hrbrain.jp/price",
+          "checkedAt": "2026-12-23",
+          "quoteReason": "従業員数・利用プロダクトに応じた個別見積もり",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "slug": "kaonavi",
+      "name": "カオナビ",
+      "vendor": "株式会社カオナビ",
+      "categories": [
+        "evaluation"
+      ],
+      "primaryCategory": "evaluation",
+      "summary": "顔写真とスキル情報で人材データベースを可視化するタレントマネジメントシステム。評価運用・配置検討に強み。",
+      "pricingUrl": "https://www.kaonavi.jp/price/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "officialHighlights": [
+        "データベース・評価・人材活用の目的に合わせたプラン選択が可能"
+      ],
+      "officialNotes": [
+        "公式サイトにて料金非公開のため要見積もりとして表示しています。"
+      ],
+      "targetScale": "中小〜大企業",
+      "defaultPlanId": "kaonavi-quote",
+      "plans": [
+        {
+          "id": "kaonavi-quote",
+          "name": "料金プラン（要問い合わせ）",
+          "model": "quote",
+          "tax": "not_stated",
+          "pricingUrl": "https://www.kaonavi.jp/price/",
+          "checkedAt": "2026-12-23",
+          "quoteReason": "登録人数・選択プランに応じた個別見積もり",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "slug": "talent-palette",
+      "name": "タレントパレット",
+      "vendor": "株式会社プラスアルファ・コンサルティング",
+      "categories": [
+        "evaluation"
+      ],
+      "primaryCategory": "evaluation",
+      "summary": "マーケティング思考のデータ分析を人事領域に適用した科学的人事・タレントマネジメントシステム。",
+      "pricingUrl": "https://www.pa-consul.co.jp/talentpalette/price/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "officialHighlights": [
+        "評価・配置・離職予測・テキストマイニングまでオールインワン対応"
+      ],
+      "officialNotes": [
+        "公式サイトにて料金非公開のため要見積もりとして表示しています。"
+      ],
+      "targetScale": "中堅〜大企業",
+      "defaultPlanId": "tp-quote",
+      "plans": [
+        {
+          "id": "tp-quote",
+          "name": "料金プラン（要問い合わせ）",
+          "model": "quote",
+          "tax": "not_stated",
+          "pricingUrl": "https://www.pa-consul.co.jp/talentpalette/price/",
+          "checkedAt": "2026-12-23",
+          "quoteReason": "従業員規模・要件に応じた個別見積もり",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "slug": "ashita-cloud",
+      "name": "あしたのクラウド",
+      "vendor": "株式会社あしたのチーム",
+      "categories": [
+        "evaluation"
+      ],
+      "primaryCategory": "evaluation",
+      "summary": "人事評価制度の構築・運用ノウハウとクラウドシステムを組み合わせた人事評価クラウド。",
+      "pricingUrl": "https://www.ashita-team.com/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "officialHighlights": [
+        "評価制度設計・運用支援とシステムを一体で相談可能"
+      ],
+      "officialNotes": [
+        "公式サイトにて料金非公開のため要見積もりとして表示しています。"
+      ],
+      "targetScale": "中小〜中堅企業",
+      "defaultPlanId": "ashita-quote",
+      "plans": [
+        {
+          "id": "ashita-quote",
+          "name": "料金プラン（要問い合わせ）",
+          "model": "quote",
+          "tax": "not_stated",
+          "pricingUrl": "https://www.ashita-team.com/",
+          "checkedAt": "2026-12-23",
+          "quoteReason": "従業員数・支援内容に応じた個別見積もり",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "slug": "hrmos-tm",
+      "name": "HRMOSタレントマネジメント",
+      "vendor": "株式会社ビズリーチ",
+      "categories": [
+        "evaluation"
+      ],
+      "primaryCategory": "evaluation",
+      "summary": "採用から入社後の評価・目標管理・サーベイまでデータを連携できるタレントマネジメントシステム。",
+      "pricingUrl": "https://hrmos.co/hr/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "officialHighlights": [
+        "HRMOS採用とのシームレスなデータ連携"
+      ],
+      "officialNotes": [
+        "公式サイトにて料金非公開のため要見積もりとして表示しています。"
+      ],
+      "targetScale": "中堅〜大企業",
+      "defaultPlanId": "hrmos-tm-quote",
+      "plans": [
+        {
+          "id": "hrmos-tm-quote",
+          "name": "料金プラン（要問い合わせ）",
+          "model": "quote",
+          "tax": "not_stated",
+          "pricingUrl": "https://hrmos.co/hr/",
+          "checkedAt": "2026-12-23",
+          "quoteReason": "従業員数・利用機能に応じた個別見積もり",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "slug": "smarthr-evaluation",
+      "name": "SmartHR 人事評価",
+      "vendor": "株式会社SmartHR",
+      "categories": [
+        "evaluation"
+      ],
+      "primaryCategory": "evaluation",
+      "summary": "SmartHRの正確な従業員データベースをそのまま活用できる人事評価・タレントマネジメント機能。",
+      "pricingUrl": "https://smarthr.jp/pricing",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "officialHighlights": [
+        "初期導入費用・サポート費用無料（※一部導入支援を除く）",
+        "15日間無料トライアルあり"
+      ],
+      "officialNotes": [
+        "タレントマネジメントプラン／HRストラテジープランまたはオプションとして個別見積もりとなります。"
+      ],
+      "targetScale": "中小〜大企業",
+      "defaultPlanId": "smarthr-eval-quote",
+      "plans": [
+        {
+          "id": "smarthr-eval-quote",
+          "name": "タレントマネジメント / HRストラテジー",
+          "model": "quote",
+          "tax": "excluded",
+          "pricingUrl": "https://smarthr.jp/pricing",
+          "checkedAt": "2026-12-23",
+          "quoteReason": "従業員数・選択プランに応じた個別見積もり",
+          "notes": [
+            "15日間無料トライアルあり"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mf-cloud-payroll",
+      "name": "マネーフォワード クラウド給与",
+      "vendor": "株式会社マネーフォワード",
+      "categories": [
+        "payroll"
+      ],
+      "primaryCategory": "payroll",
+      "summary": "給与計算・Web給与明細・年末調整をクラウド化。共通基本料金内で会計・社会保険等12サービスを連携可能。",
+      "pricingUrl": "https://biz.moneyforward.com/payroll/price/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "officialHighlights": [
+        "初期費用0円・1ヶ月無料トライアルあり",
+        "年払いで月払いより年間18,000円（税抜）お得",
+        "共通基本料金は会計・社会保険等と併用しても1回のみの計上"
+      ],
+      "officialNotes": [
+        "マネーフォワード クラウドの共通基本料金は、複数サービスを併用しても1回のみ計上されます。",
+        "2027年6月に料金体系の一部改定が予定されています（公式サポートサイトで最新情報をご確認ください）。"
+      ],
+      "targetScale": "ひとり法人〜従業員50名規模（51名以上はERP要見積もり）",
+      "defaultPlanId": "mf-pay-business",
+      "plans": [
+        {
+          "id": "mf-pay-solo",
+          "name": "ひとり法人プラン",
+          "model": "base_plus_extra_users",
+          "baseAnnualMonthly": 2480,
+          "baseAnnualTotal": 29760,
+          "baseMonthly": 3980,
+          "includedUsers": 1,
+          "extraUserPrice": 0,
+          "maxUsers": 1,
+          "tax": "excluded",
+          "pricingUrl": "https://biz.moneyforward.com/payroll/price/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "ユーザー1名限定"
+          ]
+        },
+        {
+          "id": "mf-pay-small",
+          "name": "スモールビジネスプラン",
+          "model": "base_plus_extra_users",
+          "baseAnnualMonthly": 4480,
+          "baseAnnualTotal": 53760,
+          "baseMonthly": 5980,
+          "includedUsers": 3,
+          "extraUserPrice": 0,
+          "maxUsers": 3,
+          "tax": "excluded",
+          "pricingUrl": "https://biz.moneyforward.com/payroll/price/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "3名まで基本料金内"
+          ]
+        },
+        {
+          "id": "mf-pay-business",
+          "name": "ビジネスプラン",
+          "model": "base_plus_extra_users",
+          "baseAnnualMonthly": 6480,
+          "baseAnnualTotal": 77760,
+          "baseMonthly": 7980,
+          "includedUsers": 5,
+          "extraUserPrice": 300,
+          "maxUsers": 50,
+          "extraLabel": "6名以上 300円/名",
+          "tax": "excluded",
+          "pricingUrl": "https://biz.moneyforward.com/payroll/price/",
+          "checkedAt": "2026-12-23",
+          "recommended": true,
+          "notes": [
+            "5名まで基本料金内・6名以上は300円/名/月（税抜）"
+          ]
+        },
+        {
+          "id": "mf-pay-erp",
+          "name": "中堅〜大企業向け（ERP）",
+          "model": "quote",
+          "minUsersHint": 51,
+          "tax": "excluded",
+          "pricingUrl": "https://biz.moneyforward.com/payroll/price/",
+          "checkedAt": "2026-12-23",
+          "quoteReason": "従業員51名以上目安はマネーフォワード クラウドERPとして個別見積もり",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "slug": "jobcan-payroll",
+      "name": "ジョブカン給与計算",
+      "vendor": "株式会社DONUTS",
+      "categories": [
+        "payroll"
+      ],
+      "primaryCategory": "payroll",
+      "summary": "給与・賞与計算、Web明細・帳票発行、年末調整に対応。5名までの無料プランと1名400円のシンプルな単価。",
+      "pricingUrl": "https://all.jobcan.ne.jp/plan/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": true,
+      "freePlanSummary": "従業員5名まで無料プランあり",
+      "officialHighlights": [
+        "無料プランあり（従業員5名まで）",
+        "1名400円/月（税抜）・最低利用料金2,000円/月（税抜）"
+      ],
+      "officialNotes": [
+        "公式料金は税抜表示です。画面では10%税込換算を主表示しています。"
+      ],
+      "targetScale": "小規模〜中堅企業",
+      "defaultPlanId": "jobcan-payroll-paid",
+      "plans": [
+        {
+          "id": "jobcan-payroll-free",
+          "name": "無料プラン",
+          "model": "free",
+          "maxCount": 5,
+          "countUnit": "employees",
+          "tax": "excluded",
+          "pricingUrl": "https://all.jobcan.ne.jp/plan/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "従業員5名まで利用可能（一部機能制限あり）"
+          ]
+        },
+        {
+          "id": "jobcan-payroll-paid",
+          "name": "有料プラン",
+          "model": "per_user_with_minimum",
+          "unitPriceMonthly": 400,
+          "minMonthly": 2000,
+          "tax": "excluded",
+          "pricingUrl": "https://all.jobcan.ne.jp/plan/",
+          "checkedAt": "2026-12-23",
+          "recommended": true,
+          "notes": [
+            "400円/名/月（税抜）・最低利用料金2,000円/月（税抜）"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "yayoi-kyuyo-next",
+      "name": "弥生給与 Next",
+      "vendor": "弥生株式会社",
+      "categories": [
+        "payroll"
+      ],
+      "primaryCategory": "payroll",
+      "summary": "給与計算・明細作成自体は人数無制限で基本料金のみ。Web明細配信・勤怠・労務の超過人数分だけ従量課金されるクラウド給与ソフト。",
+      "pricingUrl": "https://www.yayoi-kk.co.jp/kyuyo/price/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "officialHighlights": [
+        "初期費用0円・年契約で最大2か月分お得",
+        "給与計算・明細作成自体は従業員何名でも基本料金のみ",
+        "Web明細配信の超過分は+200円/名（税抜）と低単価"
+      ],
+      "officialNotes": [
+        "本シミュレーターでは「全従業員にWeb明細配信を行う場合（超過+200円/名）」を標準試算しています。",
+        "勤怠管理の超過は+300円/名（税抜）、労務管理の超過は+400円/名（税抜・ベーシック以上）が別途かかります。"
+      ],
+      "targetScale": "小規模〜中小企業",
+      "defaultPlanId": "yayoi-basic",
+      "plans": [
+        {
+          "id": "yayoi-entry",
+          "name": "エントリー",
+          "model": "base_plus_extra_users",
+          "baseAnnualMonthly": 1700,
+          "baseAnnualTotal": 20400,
+          "baseMonthly": 2040,
+          "includedUsers": 3,
+          "extraUserPrice": 200,
+          "extraLabel": "Web明細超過+200円/名・勤怠超過+300円/名別途",
+          "tax": "excluded",
+          "pricingUrl": "https://www.yayoi-kk.co.jp/kyuyo/price/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "Web明細・勤怠各3名含む（労務機能なし）"
+          ]
+        },
+        {
+          "id": "yayoi-basic-light",
+          "name": "ベーシックライト",
+          "model": "base_plus_extra_users",
+          "baseAnnualMonthly": 3000,
+          "baseAnnualTotal": 36000,
+          "baseMonthly": 3600,
+          "includedUsers": 3,
+          "extraUserPrice": 200,
+          "extraLabel": "Web明細超過+200円/名・勤怠超過+300円/名別途",
+          "tax": "excluded",
+          "pricingUrl": "https://www.yayoi-kk.co.jp/kyuyo/price/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "年末調整自動計算・法定調書対応。Web明細・勤怠各3名含む"
+          ]
+        },
+        {
+          "id": "yayoi-basic",
+          "name": "ベーシック",
+          "model": "base_plus_extra_users",
+          "baseAnnualMonthly": 4600,
+          "baseAnnualTotal": 55200,
+          "baseMonthly": 5520,
+          "includedUsers": 3,
+          "extraUserPrice": 200,
+          "extraLabel": "Web明細超過+200円/名・勤怠+300円/労務+400円別途",
+          "tax": "excluded",
+          "pricingUrl": "https://www.yayoi-kk.co.jp/kyuyo/price/",
+          "checkedAt": "2026-12-23",
+          "recommended": true,
+          "notes": [
+            "給与・勤怠・労務の全機能対応。各3名まで基本料金内"
+          ]
+        },
+        {
+          "id": "yayoi-basic-plus",
+          "name": "ベーシックプラス",
+          "model": "base_plus_extra_users",
+          "baseAnnualMonthly": 7000,
+          "baseAnnualTotal": 84000,
+          "baseMonthly": 8400,
+          "includedUsers": 5,
+          "extraUserPrice": 200,
+          "extraLabel": "Web明細超過+200円/名・勤怠+300円/労務+400円別途",
+          "tax": "excluded",
+          "pricingUrl": "https://www.yayoi-kk.co.jp/kyuyo/price/",
+          "checkedAt": "2026-12-23",
+          "notes": [
+            "電話サポート・労務相談付き。各5名まで基本料金内"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "officestation-kyuyomeisai",
+      "name": "オフィスステーション 給与明細",
+      "vendor": "株式会社エフアンドエム",
+      "categories": [
+        "payroll"
+      ],
+      "primaryCategory": "payroll",
+      "summary": "Web給与明細の電子化に特化したアラカルト型クラウド。20名まで一律1,100円、500名以上はさらに単価が下がる段階制。",
+      "pricingUrl": "https://www.officestation.jp/kyuyomeisai/pricing/",
+      "checkedAt": "2026-12-23",
+      "hasFreePlan": false,
+      "initialFee": {
+        "amount": 110000,
+        "tax": "included",
+        "note": "初回のみ登録料 110,000円（税込）が必要"
+      },
+      "officialHighlights": [
+        "20名まで月額一律1,100円（税込）の低ランニングコスト",
+        "人数が増えるほど1名単価が55円→44円→38.5円→33円（税込）に低減"
+      ],
+      "officialNotes": [
+        "月額利用料とは別に、初回のみ登録料110,000円（税込）がかかります。",
+        "給与計算エンジン本体ではなくWeb給与明細配信に特化した製品です。",
+        "公式ページが税込表記のため、1.1倍せず公式税込金額をそのまま表示しています。"
+      ],
+      "targetScale": "中小企業〜5,000名規模（5,001名以上は要問い合わせ）",
+      "defaultPlanId": "os-meisai-tiered",
+      "plans": [
+        {
+          "id": "os-meisai-tiered",
+          "name": "オフィスステーション 給与明細（段階単価）",
+          "model": "tiered_flat",
+          "countUnit": "employees",
+          "tax": "included",
+          "pricingUrl": "https://www.officestation.jp/kyuyomeisai/pricing/",
+          "checkedAt": "2026-12-23",
+          "recommended": true,
+          "tiers": [
+            {
+              "min": 1,
+              "max": 20,
+              "flatMonthly": 1100,
+              "label": "〜20名（一律1,100円/月）"
+            },
+            {
+              "min": 21,
+              "max": 499,
+              "perUserMonthly": 55,
+              "label": "21〜499名（55円/名）"
+            },
+            {
+              "min": 500,
+              "max": 600,
+              "perUserMonthly": 44,
+              "label": "500〜600名（44円/名）"
+            },
+            {
+              "min": 601,
+              "max": 800,
+              "perUserMonthly": 38.5,
+              "label": "601〜800名（38.5円/名）"
+            },
+            {
+              "min": 801,
+              "max": 5000,
+              "perUserMonthly": 33,
+              "label": "801〜5,000名（33円/名）"
+            },
+            {
+              "min": 5001,
+              "max": null,
+              "quote": true,
+              "label": "5,001名以上（要問い合わせ）"
+            }
+          ],
+          "notes": [
+            "別途、初期登録料110,000円（税込）が必要"
+          ]
+        }
+      ]
+    }
+  ]
+}
