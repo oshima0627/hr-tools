@@ -102,12 +102,17 @@ test("アフィリエイトリンク解決ルール: null時は公式URL・PR無
 });
 
 test("Amazonアソシエイト設定: affiliateEnabled=false時はtag無し、true時はnexeedhr-22を付与", () => {
-  assert.equal(amazonConfig.affiliateEnabled, false);
+  assert.equal(amazonConfig.affiliateEnabled, true);
   assert.equal(amazonConfig.trackingId, "nexeedhr-22");
 
-  const urlDisabled = buildAmazonSearchUrl("労務管理 本", amazonConfig);
+  const urlDisabled = buildAmazonSearchUrl("労務管理 本", {
+    ...amazonConfig,
+    affiliateEnabled: false,
+  });
   assert.ok(urlDisabled.startsWith("https://www.amazon.co.jp/s?k="));
   assert.equal(urlDisabled.includes("tag="), false);
+
+  assert.ok(buildAmazonSearchUrl("労務管理 本", amazonConfig).includes("tag=nexeedhr-22"));
 
   const urlEnabled = buildAmazonSearchUrl("労務管理 本", {
     ...amazonConfig,

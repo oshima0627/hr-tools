@@ -1,21 +1,26 @@
 # HANDOFF.md — 採用・人事ツール見積もり帳 引き継ぎ状況
 
 - **最終更新日**: 2026-12-23 (JST)
-- **ステータス**: 初期リリース版構築・検証・ビルド・初回gitコミット完了（本番デプロイ準備済み）
+- **ステータス**: 本番公開済み・Amazonアソシエイト有効化・もしも「弥生給与 Next」提携リンク反映
 
-## 完了済み
-- Next.js（App Router・静的書き出し）+ TypeScript + Tailwind CSS 4 + zod で構築
-- 4領域・22サービス・44プラン（すべて2026-12-23時点の一次情報確認済み）を収録
-  - 採用管理（ATS）: 5サービス（ジョブカン採用管理、HERP Hire、採用一括かんりくん、HRMOS採用、Talentio）
-  - 労務管理: 6サービス（freee人事労務、マネーフォワード クラウド社会保険、ジョブカン労務HR、オフィスステーション 労務、SmartHR、ジンジャー）
-  - 人事評価・タレントマネジメント: 7サービス（マネーフォワード クラウド人事管理、HRBrain、カオナビ、タレントパレット、あしたのクラウド、HRMOSタレントマネジメント、SmartHR 人事評価）
-  - 給与計算: 5サービス（freee人事労務［労務兼載］、マネーフォワード クラウド給与、ジョブカン給与計算、弥生給与 Next、オフィスステーション 給与明細）
-- `npx tsc --noEmit` / `npm run validate` / `npm test` / `npm run build` 全合格
-- `out/` に全静的ページ・`sitemap.xml`・`robots.txt`・`404.html` 生成確認済み
+## 公開情報
+- 本番URL: https://hr-tools.nexeed-lab.com/ （Cloudflare Workers Static Assets、Worker名 `hr-tools`）
+- GitHub: https://github.com/oshima0627/hr-tools （public、`main`）
+- Search Console: `sc-domain:nexeed-lab.com` に `https://hr-tools.nexeed-lab.com/sitemap.xml` 送信済み
+
+## 収録データ
+- Next.js（App Router・静的書き出し）+ TypeScript + Tailwind CSS 4 + zod
+- 4領域・22サービス・44プラン（すべて2026-12-23時点の一次情報確認済み）
+  - 採用管理（ATS）: 5サービス
+  - 労務管理: 6サービス
+  - 人事評価・タレントマネジメント: 7サービス
+  - 給与計算: 5サービス（freee人事労務［労務兼載］を含む）
+
+## 収益化状況
+- **Amazonアソシエイト**: ストアID `sunpou-22` に本サイトURLを登録済み。専用トラッキングID `nexeedhr-22` を発行済みで、`data/amazon-associates.json` の `affiliateEnabled` を `true` に切替済み（書籍検索リンクに `tag=nexeedhr-22` を付与）。
+- **もしもアフィリエイト**: サイト登録済み（`shop_site_id=711434`、媒体審査中）。「弥生シリーズ（弥生給与 Next）」は即時提携済みで、`data/affiliate-links.json` の `yayoi-kyuyo-next` スロットにもしもクリックURL・1×1インプレッション計測URLを設定済み（p_id=914 / 2026-12-23確認、PPC・ポイントサイト不可）。他21スロットは `null`（公式料金ページへ直接リンク）。
+- **A8.net**: 副サイト登録済み（サイトID `005`）。収録HRツール専用の案件はなく、既存提携は会計系のみのため、誤誘導を避けて `affiliate-links.json` には未設定。
 
 ## 次のステップ
-1. GitHub リポジトリ `oshima0627/hr-tools` へ `git remote add origin` & `git push -u origin main`
-2. Cloudflare Workers Static Assets へデプロイ（`npx wrangler deploy`）し `https://hr-tools.nexeed-lab.com/` 公開確認
-3. Google Search Console へのサイトマップ（`https://hr-tools.nexeed-lab.com/sitemap.xml`）送信
-4. ASP（もしも・A8.net等）提携承認後に `data/affiliate-links.json` の該当スロットを更新
-5. AmazonアソシエイトでトラッキングID `nexeedhr-22` を発行後、`data/amazon-associates.json` の `affiliateEnabled` を `true` へ切替
+1. もしも媒体審査の承認後、採用・労務・人事評価領域の追加案件があれば提携申請し、該当スロットを更新
+2. A8.netでHRツール専用案件が追加されたら提携申請を検討

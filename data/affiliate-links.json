@@ -21,7 +21,13 @@
     "smarthr-evaluation": null,
     "mf-cloud-payroll": null,
     "jobcan-payroll": null,
-    "yayoi-kyuyo-next": null,
+    "yayoi-kyuyo-next": {
+      "url": "https://af.moshimo.com/af/c/click?a_id=6012286&p_id=914&pc_id=1138&pl_id=72275",
+      "asp": "moshimo",
+      "verifiedAt": "2026-12-23",
+      "impressionUrl": "https://i.moshimo.com/af/i/impression?a_id=6012286&p_id=914&pc_id=1138&pl_id=72275",
+      "disclosureNote": "広告リンク（PR）"
+    },
     "officestation-kyuyomeisai": null
   }
 }
