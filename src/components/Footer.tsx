@@ -74,9 +74,8 @@ export function Footer() {
         <div className="mt-8 space-y-2 border-t border-slate-100 pt-6 text-xs leading-relaxed text-slate-500">
           <p>{siteConfig.disclaimer}</p>
           <p>{amazonConfig.disclosureText}</p>
-          <p className="pt-2 text-slate-400">
-            © {new Date().getFullYear()} {siteConfig.operator.organization} /{" "}
-            {siteConfig.siteName}
+          <p className="pt-2 text-center text-slate-400">
+            © {new Date().getFullYear()} {siteConfig.siteName}
           </p>
         </div>
       </div>
